@@ -1,0 +1,72 @@
+{
+  "gene_symbol": "RRM2",
+  "human_transcript": {
+    "gene_id": "6241",
+    "gene_symbol": "RRM2",
+    "gene_description": "ribonucleotide reductase regulatory subunit M2",
+    "organism": "Homo sapiens",
+    "taxonomy_id": 9606,
+    "accession": "NM_001034.4",
+    "transcript_title": "Homo sapiens ribonucleotide reductase regulatory subunit M2 (RRM2), transcript variant 2, mRNA",
+    "selection_reason": "confirmed by NCBI RefSeq GenBank KEYWORDS MANE Select annotation",
+    "sequence_length_nt": 3258,
+    "fasta_file": "human_target.fasta"
+  },
+  "human_variant1_transcript": {
+    "gene_id": "6241",
+    "gene_symbol": "RRM2",
+    "gene_description": "ribonucleotide reductase regulatory subunit M2",
+    "organism": "Homo sapiens",
+    "taxonomy_id": 9606,
+    "accession": "NM_001165931.1",
+    "transcript_title": "Homo sapiens ribonucleotide reductase regulatory subunit M2 (RRM2), transcript variant 1, mRNA",
+    "selection_reason": "preferred curated NM_ transcript variant 1",
+    "sequence_length_nt": 3452,
+    "fasta_file": "human_variant1.fasta"
+  },
+  "human_cds": {
+    "accession": "NM_001034.4",
+    "genbank_file": "NM_001034.4.gb",
+    "start_1based": 61,
+    "end_1based": 1230,
+    "coordinate_convention": "1-based inclusive"
+  },
+  "mouse_transcript": {
+    "gene_id": "20135",
+    "gene_symbol": "Rrm2",
+    "gene_description": "ribonucleotide reductase M2",
+    "organism": "Mus musculus",
+    "taxonomy_id": 10090,
+    "accession": "NM_009104.2",
+    "transcript_title": "Mus musculus ribonucleotide reductase M2 (Rrm2), mRNA",
+    "selection_reason": "only linked curated NM_ RefSeq mRNA",
+    "sequence_length_nt": 2199,
+    "fasta_file": "mouse_target.fasta"
+  },
+  "human_fasta_header": "NM_001034.4 Homo sapiens ribonucleotide reductase regulatory subunit M2 (RRM2), transcript variant 2, mRNA [organism=Homo sapiens] [gene=RRM2] [taxid=9606]",
+  "candidate_window_length_nt": 19,
+  "candidate_step_nt": 1,
+  "minimum_spacing_between_shortlist_starts_nt": 25,
+  "candidate_count": 3240,
+  "passing_primary_filters": 1190,
+  "human_mouse_exactly_conserved_count": 109,
+  "covers_both_isoforms_count": 3240,
+  "cds_shortlist_counts": {
+    "eligible_cds_dual_isoform": 417,
+    "eligible_exact_mouse_cds_dual_isoform": 52,
+    "exact_mouse_after_spacing": 7,
+    "conserved_fallback_added": 3
+  },
+  "top10_cds_human_count": 10,
+  "top10_cds_conserved_count": 10,
+  "top20_count": 20,
+  "top20_includes_candidates_failing_primary_filters": false,
+  "hard_filters": [
+    "canonical A/C/G/T bases",
+    "GC content 30%-52% inclusive",
+    "no run of four or more identical bases",
+    "no UGUGU or GUCCUUCAA motif on either strand"
+  ],
+  "scoring_note": "Transparent heuristic weighted GC 30%, guide-end AU asymmetry 25%, Reynolds rule count 20%, Ui-Tei Class Ia rule count 15%, and simple hairpin score 10%; sequence red flags receive extra penalties. This is not a validated efficacy predictor.",
+  "created_utc": "2026-11-24T05:09:18.350553+00:00"
+}
